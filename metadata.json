@@ -1,0 +1,6 @@
+{
+  "name": "Brian Movie Hub",
+  "description": "Uganda translated movies hub with Mobile Money payments starting from UGX 1,000 to 0791008481 and transaction confirmation tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

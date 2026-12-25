@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Brian Movie Hub</string>
+    <string name="brand_tagline">Uganda VJ Translated Cinema</string>
+    <string name="merchant_phone_display">0791008481</string>
+    <string name="merchant_name">Brian Movie Hub</string>
+    <string name="merchant_network_hint">MTN MoMo &amp; Airtel Money</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_my_hub">My Hub</string>
+    <string name="nav_wallet">Payments</string>
+
+    <!-- Home & Hero -->
+    <string name="badge_featured">FEATURED PREMIERE</string>
+    <string name="badge_starting_price">From UGX 1,000</string>
+    <string name="badge_unlocked">Unlocked</string>
+    <string name="action_watch_now">Watch Now</string>
+    <string name="action_unlock_movie">Unlock • UGX %1$s</string>
+    <string name="action_details">Details</string>
+    <string name="action_see_all">See All</string>
+    <string name="section_trending">Trending Translated</string>
+    <string name="section_action_pack">Non-Stop Action</string>
+    <string name="section_drama_romance">Heart &amp; Kampala Drama</string>
+    <string name="section_budget_picks">Quick Picks • UGX 1,000</string>
+
+    <!-- Browse & Search -->
+    <string name="search_placeholder">Search movies, VJs, languages…</string>
+    <string name="filter_all">All</string>
+    <string name="empty_search_title">No matching movies found</string>
+    <string name="empty_search_body">Try another VJ name, genre, or translated language.</string>
+
+    <!-- My Hub -->
+    <string name="my_hub_unlocked_tab">Unlocked</string>
+    <string name="my_hub_watchlist_tab">Watchlist</string>
+    <string name="empty_unlocked_title">No unlocked movies yet</string>
+    <string name="empty_unlocked_body">Unlock any translated movie starting from UGX 1,000 via Mobile Money to 0791008481.</string>
+    <string name="empty_watchlist_title">Your watchlist is empty</string>
+    <string name="empty_watchlist_body">Save translated movies you want to watch later.</string>
+
+    <!-- Mobile Money Payment Flow -->
+    <string name="momo_sheet_title">Mobile Money Checkout</string>
+    <string name="momo_send_to_label">Send Payment To</string>
+    <string name="momo_copy_number">Copy Number</string>
+    <string name="momo_copied_toast">Copied 0791008481</string>
+    <string name="momo_select_provider">Select Mobile Money Network</string>
+    <string name="momo_provider_mtn">MTN MoMo</string>
+    <string name="momo_provider_airtel">Airtel Money</string>
+    <string name="momo_select_plan">Select Access Option</string>
+    <string name="momo_custom_amount">Or enter custom amount (min UGX 1,000)</string>
+    <string name="momo_payer_phone">Your Mobile Money Phone Number</string>
+    <string name="momo_payer_phone_hint">e.g. 0772123456 or 0752123456</string>
+    <string name="momo_error_phone">Enter a valid 10-digit Uganda phone number starting with 07.</string>
+    <string name="momo_error_amount">Minimum payment amount is UGX 1,000.</string>
+    <string name="momo_send_prompt">Send Payment Prompt</string>
+    <string name="momo_dial_ussd">Open USSD Dialer</string>
+    <string name="momo_confirm_title">Confirm Mobile Money Prompt</string>
+    <string name="momo_confirm_desc">Approve the prompt on your phone to send UGX %1$s to Brian Movie Hub (0791008481). Enter your SMS Transaction ID below to confirm immediately.</string>
+    <string name="momo_tx_id_label">Transaction Reference ID</string>
+    <string name="momo_tx_id_hint">e.g. MP261224.8481</string>
+    <string name="momo_confirm_paid">Confirm Payment</string>
+    <string name="momo_cancel_tx">Cancel</string>
+    <string name="momo_retry_tx">Try Again</string>
+    <string name="momo_processing">Checking payment prompt…</string>
+    <string name="momo_success_title">Payment Confirmed!</string>
+    <string name="momo_success_body">Your movie access is now unlocked and receipt saved.</string>
+    <string name="momo_disclosure">Direct carrier auto-prompt requires a merchant API gateway. Use the dialer button or transfer to 0791008481, then confirm your transaction ID below to unlock on this device.</string>
+
+    <!-- Wallet -->
+    <string name="wallet_title">Mobile Money Hub</string>
+    <string name="wallet_subtitle">Pay directly to 0791008481 starting from UGX 1,000</string>
+    <string name="wallet_total_spent">Confirmed Total</string>
+    <string name="wallet_transactions_header">Transaction History</string>
+    <string name="wallet_no_transactions">No transactions yet</string>
+    <string name="wallet_no_transactions_body">Select any movie or top up a pass starting from UGX 1,000 to see your confirmation receipts here.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark">Toggle watchlist</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_play">Play movie</string>
+    <string name="cd_copy">Copy phone number</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>
